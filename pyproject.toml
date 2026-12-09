@@ -9,12 +9,12 @@ version = "11.2.0"
 authors = [ {name = "David Banas",     email = "capn.freako@gmail.com"}
           ]
 readme = "README.md"
-requires-python = ">=3.10,<3.14"
+requires-python = ">=3.11,<3.14"
 dependencies = [
     "chaco==6.1.1",
-    "click==8.4.2",
+    "click==8.5.1",
     "enable==6.1.0",
-    "kiwisolver==1.5.0",
+    "kiwisolver==1.5.1",
     "numpy>=1.26",
     "optuna==4.9.0",
     "pandas>=2.0",
@@ -23,10 +23,10 @@ dependencies = [
     "pyface==8.0.0",
     "pyibis-ami[gui]>=10.1.0,<11",
     "pyside6==6.10.2",
-    "pyyaml==6.0.3",
+    "pyyaml==6.0.4",
     "scikit-rf==2.0.1",
     "scipy>=1.15",
-    "traits==7.1.0",
+    "traits==7.3.0",
     "traitsui==8.0.0",
     "xlrd==2.0.2",
 ]
@@ -40,7 +40,6 @@ classifiers=[
     "Intended Audience :: Science/Research",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -133,6 +132,10 @@ module = [
 ]
 follow_untyped_imports = true
 
+[tool.uv]
+exclude-newer = "7 days"
+constraint-dependencies = ["certifi>=2026.10.19"]
+
 [tool.uv.workspace]
 members = [
     "PyAMI",
@@ -148,7 +151,7 @@ dev = [
     "mcp>=2.0.0",
     "mypy>=1.19.1",
     "myst-parser>=4.0.0",
-    "pip>=25.3",
+    "pip>=26.2.2",
     "pytest>=9.0.2",
     "pytest-cov>=7.0.0",
     "pytest-xdist>=3.8.0",
