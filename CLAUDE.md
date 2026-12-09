@@ -50,7 +50,7 @@ uv run pytest tests/
 # Run a single test
 uv run pytest tests/test_basic.py::TestBasic::test_status
 
-# Run tests across all supported Python versions (3.10, 3.11, 3.12)
+# Run tests across all supported Python versions (3.11, 3.12, 3.13)
 make test
 
 # Lint (ruff + flake8, line-length 119)
